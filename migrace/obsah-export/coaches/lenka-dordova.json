@@ -1,0 +1,43 @@
+{
+ "typ": "coach",
+ "titulek": "Lenka Ďorďová",
+ "slug": "lenka-dordova",
+ "url": "/coach/lenka-dordova/",
+ "datum": "2024-01-13 22:39:45",
+ "foto": "https://coachville.eu/wp-content/uploads/2024/01/unnamed-5-e1705181929764.png",
+ "certifikace": "",
+ "stitky": [
+  {
+   "slug": "hr",
+   "nazev": "HR"
+  },
+  {
+   "slug": "kariera",
+   "nazev": "kariera"
+  },
+  {
+   "slug": "leadership",
+   "nazev": "Leadership"
+  },
+  {
+   "slug": "obchod",
+   "nazev": "Obchod"
+  },
+  {
+   "slug": "seberozvoj-cs",
+   "nazev": "seberozvoj"
+  },
+  {
+   "slug": "work-life-balance-cs",
+   "nazev": "work-life balance"
+  }
+ ],
+ "seo": {
+  "title": "Coachville | Lenka Ďorďová | Coachville",
+  "description": "Chceš zistiť PREČO ... ? a či si DOSŤ ... ? VYKROČME SPOLU nájsť odpoveď a počúvať SVOJE SRDCE",
+  "og_image": "https://coachville.eu/wp-content/uploads/2024/01/unnamed-5-e1705181929764.png",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+ },
+ "obsah_html": "<section class=\"wp-block-group coach-afterhero\"><p class=\"has-text-align-center large\">Chceš zistiť PREČO ... ? a&nbsp;či si DOSŤ ... ? VYKROČME SPOLU nájsť odpoveď a počúvať SVOJE SRDCE</p>\n</section>\n\n<div class=\"wp-block-group rezervace\"><p class=\"has-text-align-center btn btn-primary\"><a href=\"#\">Rezervovat termín úvodní konzultace</a></p>\n</div>\n\n<section class=\"wp-block-group o-mne\"><div class=\"wp-block-columns\"><div class=\"wp-block-column\"><h3 class=\"wp-block-heading\" id=\"zamereni\">Zaměření</h3>\n\n</div>\n\n<div class=\"wp-block-column\"><h3 class=\"wp-block-heading\" id=\"moje-bio\">Kdo jsem...</h3>\n\n<ul><li>Žena, ktorá pracuje často&nbsp; v&nbsp;mužskom kolektíve. Rozumiem slovám, ktoré možno niekedy nevyslovíš.&nbsp;</li>\n\n<li>Pracujem vytrvalo a&nbsp;nevzdávam sa aj ked prídu prekážky</li>\n\n<li>Prekonané výzvy ma posilňujú</li>\n</ul>\n\n<h3 class=\"wp-block-heading\" id=\"tady-a-ted\">S čím ti pomožem...</h3>\n\n<ul><li>Vnímať a&nbsp;počúvať SEBA</li>\n\n<li>Spoznať dôvody PREČO...</li>\n\n<li>Zamyslieť sa nad tým ČI SI DOSŤ ...</li>\n\n<li>Nájsť ZMYSEL života aj ked sa zdá, že sa vytráca</li>\n\n<li>Využiť Tvoju vnútornu SILU a&nbsp;ENERGIU pre ZMENU</li>\n</ul>\n</div>\n</div>\n</section>",
+ "obsah_bloky_wp": "<!-- wp:group {\"tagName\":\"section\",\"className\":\"coach-afterhero\"} -->\n<section class=\"wp-block-group coach-afterhero\"><!-- wp:paragraph {\"align\":\"center\",\"className\":\"large\"} -->\n<p class=\"has-text-align-center large\">Chceš zistiť PREČO ... ? a&nbsp;či si DOSŤ ... ? VYKROČME SPOLU nájsť odpoveď a počúvať SVOJE SRDCE</p>\n<!-- /wp:paragraph --></section>\n<!-- /wp:group -->\n\n<!-- wp:group {\"className\":\"rezervace\"} -->\n<div class=\"wp-block-group rezervace\"><!-- wp:paragraph {\"align\":\"center\",\"className\":\"btn btn-primary\"} -->\n<p class=\"has-text-align-center btn btn-primary\"><a href=\"#\">Rezervovat termín úvodní konzultace</a></p>\n<!-- /wp:paragraph --></div>\n<!-- /wp:group -->\n\n<!-- wp:group {\"tagName\":\"section\",\"className\":\"o-mne\"} -->\n<section class=\"wp-block-group o-mne\"><!-- wp:columns -->\n<div class=\"wp-block-columns\"><!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\" id=\"zamereni\">Zaměření</h3>\n<!-- /wp:heading -->\n\n<!-- wp:post-terms {\"term\":\"post_tag\",\"separator\":\" \"} /--></div>\n<!-- /wp:column -->\n\n<!-- wp:column -->\n<div class=\"wp-block-column\"><!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\" id=\"moje-bio\">Kdo jsem...</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul><!-- wp:list-item -->\n<li>Žena, ktorá pracuje často&nbsp; v&nbsp;mužskom kolektíve. Rozumiem slovám, ktoré možno niekedy nevyslovíš.&nbsp;</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Pracujem vytrvalo a&nbsp;nevzdávam sa aj ked prídu prekážky</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Prekonané výzvy ma posilňujú</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list -->\n\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\" id=\"tady-a-ted\">S čím ti pomožem...</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul><!-- wp:list-item -->\n<li>Vnímať a&nbsp;počúvať SEBA</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Spoznať dôvody PREČO...</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Zamyslieť sa nad tým ČI SI DOSŤ ...</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Nájsť ZMYSEL života aj ked sa zdá, že sa vytráca</li>\n<!-- /wp:list-item -->\n\n<!-- wp:list-item -->\n<li>Využiť Tvoju vnútornu SILU a&nbsp;ENERGIU pre ZMENU</li>\n<!-- /wp:list-item --></ul>\n<!-- /wp:list --></div>\n<!-- /wp:column --></div>\n<!-- /wp:columns --></section>\n<!-- /wp:group -->"
+}

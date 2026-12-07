@@ -1,0 +1,15 @@
+{
+ "typ": "page",
+ "titulek": "Homepage",
+ "slug": "homepage",
+ "url": "/",
+ "sablona_natvrdo_v_theme": true,
+ "seo": {
+  "title": "Koučovací výcvik s ICF Level 3 akreditací, příprava na ACC, PCC, MCC | CoachVille",
+  "description": "Koučovací výcvik s ICF Level 3 akreditací. 23 let zkušeností, neomezené opakování zdarma, studium v češtině i angličtině. Příprava na ACC, PCC, MCC.",
+  "og_image": null,
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+ },
+ "obsah_html": "",
+ "obsah_bloky_wp": ""
+}

@@ -1,0 +1,15 @@
+{
+ "typ": "page",
+ "titulek": "Blog",
+ "slug": "blog",
+ "url": "/blog/",
+ "sablona_natvrdo_v_theme": true,
+ "seo": {
+  "title": "Coachville | Blog o koučování a koučovacím výcviku | CoachVille",
+  "description": "Články o koučování, koučovacím výcviku a profesním rozvoji koučů. Příprava na ACC, PCC, MCC s ICF Level 3 akreditací.",
+  "og_image": null,
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+ },
+ "obsah_html": "",
+ "obsah_bloky_wp": ""
+}

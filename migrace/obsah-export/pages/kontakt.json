@@ -1,0 +1,15 @@
+{
+ "typ": "page",
+ "titulek": "Kontakt",
+ "slug": "kontakt",
+ "url": "/kontakt/",
+ "sablona_natvrdo_v_theme": true,
+ "seo": {
+  "title": "Coachville | Kontakt | CoachVille - ICF Level 3 akreditovaná koučovací škola",
+  "description": "Kontaktujte CoachVille - ICF Level 3 akreditovanou koučovací školu. Příprava na ACC, PCC, MCC. Rádi zodpovíme vaše dotazy.",
+  "og_image": null,
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+ },
+ "obsah_html": "",
+ "obsah_bloky_wp": ""
+}

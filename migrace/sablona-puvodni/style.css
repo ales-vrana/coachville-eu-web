@@ -1,0 +1,33 @@
+/*
+Theme Name: Mrstikm Naked
+Theme URI: http://bckmn.com/naked-wordpress
+Author: Martin Mrstik
+Author URI: https://www.martin-mrstik.tech/
+Description: Modified naked WordPress theme
+Version: 1.0
+License: GNU General Public License
+*/
+
+.post .hero.slim img {
+	object-position: top center !important;
+}
+.post .hero.slim::before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	background: rgba(0,0,0,0.5);
+}
+.the-content h2,
+.the-content h3, 
+.the-content h4,
+.the-content h5,
+.the-content h6 {
+	margin: 1.5em 0 .9em !important;
+}
+.the-content paragraph {
+	margin: 1.5em 0 .9em !important;
+}

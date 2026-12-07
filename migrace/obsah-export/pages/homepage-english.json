@@ -1,0 +1,15 @@
+{
+ "typ": "page",
+ "titulek": "Homepage - English",
+ "slug": "homepage-english",
+ "url": "/en/homepage-english/",
+ "sablona_natvrdo_v_theme": true,
+ "seo": {
+  "title": "Homepage - English | Coachville",
+  "description": null,
+  "og_image": null,
+  "robots": "follow, noindex"
+ },
+ "obsah_html": "",
+ "obsah_bloky_wp": ""
+}

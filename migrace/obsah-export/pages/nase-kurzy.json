@@ -1,0 +1,15 @@
+{
+ "typ": "page",
+ "titulek": "Naše kurzy",
+ "slug": "nase-kurzy",
+ "url": "/nase-kurzy/",
+ "sablona_natvrdo_v_theme": true,
+ "seo": {
+  "title": "Coachville | Koučovací kurzy s ICF Level 3 akreditací, ICF ACC, PCC, MCC | CoachVille",
+  "description": "ICF Level 3 akreditované koučovací kurzy. Příprava na ACC, PCC, MCC. Neomezené opakování bez poplatků, studujte česky i anglicky za jednu cenu.",
+  "og_image": null,
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+ },
+ "obsah_html": "",
+ "obsah_bloky_wp": ""
+}
