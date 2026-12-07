@@ -173,7 +173,7 @@ Tři adresy mají ve slugu neviditelný znak (U+FFFC), který se v adrese zapisu
 | 13 | Odkaz přes webmail (Tiscali, Gmail), LinkedIn s mezerou v adrese, stará adresa ICF | 4 odkazy | opravit ručně |
 | 14 | V sitemapě jsou prázdné stránky `/clickfunnels/` a `/clickfunnels/automaticky-vytvoreny-koncept/` | 2 adresy | přesměrovat na homepage, ze sitemapy vyřadit (schválená výjimka) |
 | 15 | Prázdné indexovatelné archivy `/en/coach/`, `/en/course/` | 2 adresy | přesměrovat na české verze (schválená výjimka) |
-| 16 | Web si protiřečí v úrovni akreditace: nadpisy říkají „ICF Level 3", ale patička na všech 323 stránkách, text na stránkách Naše kurzy, Kontakt a Talent Meeting a logo říkají „ICF Level 2" | celý web | všude sjednotit na **ICF Level 3** (rozhodnutí O10). Odznak s číslicí 2 na stránce Naše kurzy a loga v patičce nahradit grafikou Level 3, kterou dodá Aleš |
+| 16 | Web si protiřečí v úrovni akreditace: nadpisy říkají „ICF Level 3", ale patička na všech 323 stránkách, text na stránkách Naše kurzy, Kontakt a Talent Meeting a logo říkají „ICF Level 2" | celý web | texty sjednotit na **ICF Level 3** (rozhodnutí O10). Odznaky podle rozhodnutí O11: patička Level 1 + 2 + 3, Naše kurzy Level 1 + 2 |
 | 17 | Patička uvádí „Copyright 2024" | celý web | rok generovat automaticky |
 | 18 | Na mobilu přetéká text z kruhů v sekci výhod na homepage a titulky v kartách článků jsou oříznuté (ověřeno na snímku 390 px s písmem Gotham) | homepage | upravit velikost písma a výšku karet na mobilu |
 
@@ -254,11 +254,13 @@ Návrat zpět: do 30 dní po přepnutí stačí vrátit DNS záznam na původní
 | O8 | Angličtina | čeština hlavní; angličtina připravená v kódu, neveřejná (kap. 2.4) |
 | O9 | Repozitář | `ales-vrana/coachville-eu-web` |
 | O10 | Akreditace | správně je ICF Level 3, všechny výskyty Level 2 nahradit |
+| O11 | Odznaky ICF | škola má akreditaci Level 1, Level 2 i Level 3. **Patička:** všechny tři odznaky (Level 1, 2, 3) místo loga ACTP. **Stránka Naše kurzy:** odznaky Level 1 a Level 2 místo dnešního odznaku s číslicí 2. Soubory jsou v `public/img/icf/` |
+| O12 | ACTP | nikde na webu se nesmí objevit, ani textem, ani logem. Dnes je v patičce (logo `footer-cert-4.png`, všechny stránky) a v textu jednoho profilu kouče (`/coach/dagmar-dreiseitelova-2/`, popis jejího vzdělání). Build obsahuje kontrolu, která selže, pokud se řetězec ACTP objeví v obsahu nebo v šablonách |
 
 ### Co ještě chybí k zahájení fáze 1
 
 1. Prázdný repozitář `coachville-eu-web` na GitHubu (založí Aleš, nebo dá souhlas k založení).
-2. Grafika odznaku ICF Level 3 (náhrada za odznak s číslicí 2).
+2. Grafika odznaků ICF: dodáno 7. 12. (Level 1, 2, 3).
 3. Adresy profilů na LinkedInu a YouTube.
 4. Exporty z GTM a Search Console (nejsou podmínkou fáze 1, jsou podmínkou přepnutí).
 
