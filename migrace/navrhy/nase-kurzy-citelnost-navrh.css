@@ -1,0 +1,18 @@
+/* === Nase kurzy: citelnost (navrh) === */
+.page-id-39 .study ol li p { font-size: 1.1875rem; line-height: 1.6; }
+.page-id-39 .study .subheading, .page-id-39 .hero .subheading { font-size: 1rem; }
+.page-id-39 .kurzy span.larger { font-size: 1.1875rem; line-height: 1.6; display: block; }
+.kurzy .courses > .course h3 { font-size: 1.625rem; line-height: 1.3; }
+.kurzy .courses > .course .detail { display: flex; flex-direction: column; flex: 1 1 auto; }
+.kurzy .courses > .course .description { color: #E3E9FA; height: auto !important; }
+.kurzy .courses > .course .detail > a { margin-top: auto; padding-top: 2rem; align-self: center; }
+.kurzy .courses > .course .description p { font-size: 1.125rem; line-height: 1.55; }
+.kurzy .courses > .course .tags { font-size: 1rem; color: #E3E9FA; }
+.kurzy .courses > .course .tags .tag { font-size: 1rem; line-height: 1.3; padding: 1.1em 0.6em; }
+.kurzy .courses > .course a { font-size: 1.1875rem; font-weight: 700; }
+@media screen and (max-width: 767px) {
+  .page-id-39 .study ol li p, .page-id-39 .kurzy span.larger { font-size: 1.125rem; }
+  .kurzy .courses > .course h3 { font-size: 1.375rem; }
+  .kurzy .courses > .course .description p { font-size: 1.0625rem; }
+}
+/* === konec === */
