@@ -101,3 +101,13 @@ p.larger { font-size: 1.3125rem; }
   .home .hero h1.title br { display: none; }
 }
 /* === konec bloku Homepage nadpis === */
+/* === Kontakt bez mapy (12. 12. 2026) === */
+.hero.contact { background: #FFF; padding: 70px 0 50px; }
+.hero.contact > img { display: none; }
+.hero.contact .hero-texts { position: static; transform: none; margin: 0 auto; color: #394A82; }
+.page-id-155 .contacts { margin-top: 0; }
+.contacts .btn.btn-primary { white-space: normal; line-height: 1.35em; max-width: 100%; }
+@media screen and (max-width: 767px) {
+  .hero.contact { height: auto; padding: 45px 0 30px; }
+}
+/* === konec: Kontakt bez mapy === */
