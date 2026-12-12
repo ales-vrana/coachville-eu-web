@@ -54,6 +54,8 @@ Export obsahu a uložené HTML jsou ze 7. 12. 2026. Vše, co se na starém webu 
 
 ## Zjištění při úpravách
 
+- **WordPress při zobrazení potichu přepisuje texty.** V obsahu stránky mění spojovník s mezerami na pomlčku, tři tečky na výpustku, rovné uvozovky na oblé a `:D` nebo `:-)` na obrázkové smajlíky. U referencí na stránce Zkušenosti to měnilo doslovné znění. Tyto znaky jsou proto v obsahu zapsané číselnými entitami (`&#45;`, `&#58;`, `&#46;` ...). Ověřeno 12. 12.: všech 333 textů, jmen a dat na živé stránce se shoduje se zdrojem znak po znaku. Nový web tyto úpravy dělat nesmí.
+
 - **Pozor na ukládání formuláře Newsletter přes REST API.** Plugin „CF7 to Webhook" si při každém uložení formuláře čte své nastavení z odeslaných polí. Když v požadavku chybí, vypne se odesílání na webhook (`activate` = 0). Stalo se 12. 12. ve 12:13, opraveno do minuty, ověřeno během workflow v Zapieru. Při uložení přes REST vždy poslat i `ctz-webhook-activate=1` a `ctz-webhook-hook-url`. Uložení v administraci WordPressu tímto netrpí.
 
 - Certifikační loga v zápatí (ACC, PCC, Prism, ACTP) jsou v `footer.php` zakomentovaná, na webu se tedy **nezobrazují**. Dřívější údaj v zadání, že je logo ACTP vidět na všech stránkách, byl chybný: obrázky byly jen v komentáři HTML.
