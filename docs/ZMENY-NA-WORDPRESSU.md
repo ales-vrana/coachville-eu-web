@@ -19,6 +19,7 @@ Export obsahu a uložené HTML jsou ze 7. 12. 2026. Vše, co se na starém webu 
 | Telefon na stránce Kontakt | `page-kontakt.php` | nebyl | `+420 734 690 487` nad e-mailem info@coachville.eu; odkazy ve sloupci pod sebou |
 | Akreditace na stránce Kontakt | `page-kontakt.php`, 2 místa | `ICF Level 2` | `ICF Level 3` |
 | Nadpis na homepage | `front-page.php` | `Máme pevné základy aneb přes 23 let školy Coachville` | `Máme pevné základy aneb přes 25 let výcviku Coachville` |
+| Větší odstavce | Vlastní CSS, blok „Vetsi odstavce" | 18 px (na mobilu 16 px): citát v sekci Metodika na homepage, `p.larger` (Naši kouči, Naše kurzy, Chci se stát koučem), zvýrazněný blok na stránkách kurzů, nadpisy H2 v článcích | 21 px (na mobilu 19 px) |
 | Tlačítko v hlavním menu | menu „Hlavní menu", položka č. 6, třída `menu-cta` | nebylo | `Přípravný kurz zdarma` → `https://start.coachville.eu`, tyrkysové tlačítko (Vlastní CSS, blok „Tlacitko v menu") |
 
 ## Zjištění při úpravách

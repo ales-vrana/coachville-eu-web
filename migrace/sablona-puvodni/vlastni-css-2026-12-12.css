@@ -85,3 +85,12 @@ nav.mobile-navigation li.menu-cta > a { margin: 0.6em 0 0 1.07em; }
 /* === Kontakt: telefon a e-maily pod sebou (Claude, 12. 12. 2026) === */
 .contacts .column a { display: block; }
 /* === konec bloku Kontakt === */
+/* === Vetsi odstavce: puvodne 18 px, nove 21 px (Claude, 12. 12. 2026) === */
+.metodika .quote { font-size: 1.3125rem; }
+@media screen and (max-width: 767px) {
+  .metodika .quote { font-size: 1.1875rem; }
+}
+p.larger { font-size: 1.3125rem; }
+.single-post h2 { font-size: 1.3125rem; }
+.generic-page .hightlight, .single-course .hightlight { font-size: 1.3125rem; }
+/* === konec bloku Vetsi odstavce === */
