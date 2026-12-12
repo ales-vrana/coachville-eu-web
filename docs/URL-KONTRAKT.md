@@ -117,3 +117,7 @@ Další kontroly ve fázi 3:
 ## Dodatek 12. 12. 2026: nová adresa `/zkusenosti/`
 
 Po inventuře přibyla na živém webu stránka **Zkušenosti** (`/zkusenosti/`, id 3304, v menu mezi Blog a Kontakt). Je indexovatelná (robots index, follow, canonical na sebe). V sitemapě `page-sitemap.xml` se 12. 12. ve 12:08 ještě neobjevila, ověřit. Nový web ji musí obsloužit na stejné adrese se stavem 200. Inventář má tím 399 adres. Obsah stránky není v exportu ze 7. 12., kopie je v `migrace/obsah-novy/zkusenosti-obsah.html`.
+
+## Dodatek 12. 12. 2026: `/level-1/` je neindexovaná
+
+Na přání majitele má stránka `/level-1/` od 12. 12. 2026 značku `noindex, follow`. Adresa dál existuje a odpovídá 200, jen nemá být ve vyhledávačích ani ve vyhledávání ChatGPT. Nový web: stejná adresa, `noindex, follow`, mimo sitemapu. Kontrola parity má u této adresy očekávat `noindex`.
