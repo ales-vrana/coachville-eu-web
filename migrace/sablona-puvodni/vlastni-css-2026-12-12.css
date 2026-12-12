@@ -94,3 +94,10 @@ p.larger { font-size: 1.3125rem; }
 .single-post h2 { font-size: 1.3125rem; }
 .generic-page .hightlight, .single-course .hightlight { font-size: 1.3125rem; }
 /* === konec bloku Vetsi odstavce === */
+/* === Homepage: hlavni nadpis na tri radky (Claude, 12. 12. 2026) === */
+.home .hero h1.title { font-size: clamp(1.75rem, 3.3vw, 3rem); white-space: nowrap; width: max-content; max-width: none; position: relative; left: 50%; transform: translate(-50%, -40px); text-align: center; }
+@media screen and (max-width: 767px) {
+  .home .hero h1.title { font-size: 1.625rem; white-space: normal; width: auto; left: auto; transform: none; }
+  .home .hero h1.title br { display: none; }
+}
+/* === konec bloku Homepage nadpis === */
