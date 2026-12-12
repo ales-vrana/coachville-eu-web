@@ -22,6 +22,7 @@ Export obsahu a uložené HTML jsou ze 7. 12. 2026. Vše, co se na starém webu 
 | Větší odstavce | Vlastní CSS, blok „Vetsi odstavce" | 18 px (na mobilu 16 px): citát v sekci Metodika na homepage, `p.larger` (Naši kouči, Naše kurzy, Chci se stát koučem), zvýrazněný blok na stránkách kurzů, nadpisy H2 v článcích | 21 px (na mobilu 19 px) |
 | Hlavní nadpis homepage (H1) | `front-page.php` | `Jediná škola v ČR/SK s nejvyšší úrovní ICF akreditace Level 3` | nejdřív `Výcvik koučů s akreditacemi ICF Level 1, 2, 3`, pak `Koučovací výcvik s ICF Level 3 akreditací, příprava na ACC, PCC, MCC`, finálně na tři řádky: `Koučovací výcvik` / `ICF Level 1+2+3 akreditace,` / `příprava na ICF ACC, PCC, MCC` (zalomení natvrdo, na mobilu volně; menší písmo, Vlastní CSS blok „Homepage nadpis") |
 | Tlačítko v hlavním menu | menu „Hlavní menu", položka č. 6, třída `menu-cta` | nebylo | `Přípravný kurz zdarma` → `https://start.coachville.eu`, tyrkysové tlačítko (Vlastní CSS, blok „Tlacitko v menu") |
+| Tři kroky na stránce Chci se stát koučem | `page-chci-se-stat-koucem.php`, blok `only-steps` | `Nastuduj bezplatný startovací balíček` / `Polož nám dotazy, které tě napadnou` / `Přihlaš se a začni novou životní cestu` | `Nastuduj si přípravný kurz zdarma` / `Zúčastni se výběrového řízení` / `Začni novou kariérní cestu` (tučně první slova: Nastuduj si, Zúčastni se, Začni) |
 
 ## Formulář Newsletter → Ecomail (12. 12. 2026)
 
