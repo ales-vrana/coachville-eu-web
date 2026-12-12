@@ -20,8 +20,17 @@ Export obsahu a uložené HTML jsou ze 7. 12. 2026. Vše, co se na starém webu 
 | Akreditace na stránce Kontakt | `page-kontakt.php`, 2 místa | `ICF Level 2` | `ICF Level 3` |
 | Nadpis na homepage | `front-page.php` | `Máme pevné základy aneb přes 23 let školy Coachville` | `Máme pevné základy aneb přes 25 let výcviku Coachville` |
 | Větší odstavce | Vlastní CSS, blok „Vetsi odstavce" | 18 px (na mobilu 16 px): citát v sekci Metodika na homepage, `p.larger` (Naši kouči, Naše kurzy, Chci se stát koučem), zvýrazněný blok na stránkách kurzů, nadpisy H2 v článcích | 21 px (na mobilu 19 px) |
-| Hlavní nadpis homepage (H1) | `front-page.php` | `Jediná škola v ČR/SK s nejvyšší úrovní ICF akreditace Level 3` | `Výcvik koučů s akreditacemi ICF Level 1, 2, 3` |
+| Hlavní nadpis homepage (H1) | `front-page.php` | `Jediná škola v ČR/SK s nejvyšší úrovní ICF akreditace Level 3` | nejdřív `Výcvik koučů s akreditacemi ICF Level 1, 2, 3`, pak finálně `Koučovací výcvik s ICF Level 3 akreditací, příprava na ACC, PCC, MCC` |
 | Tlačítko v hlavním menu | menu „Hlavní menu", položka č. 6, třída `menu-cta` | nebylo | `Přípravný kurz zdarma` → `https://start.coachville.eu`, tyrkysové tlačítko (Vlastní CSS, blok „Tlacitko v menu") |
+
+## Formulář Newsletter → Ecomail (12. 12. 2026)
+
+- Formulář Newsletter (Contact Form 7, id 196; homepage, Kontakt, profily koučů) posílá data přes plugin „CF7 to Webhook" na Zapier.
+- Původní adresa webhooku (starý Zap, končí `b8k68f0`) zůstala, přidána druhá: nový Zapier workflow „Web coachville.eu - newsletter formulář -> Ecomail WARMUP" (id `01a269af-b0bd-7aee-b340-3e11cdce6fe5`).
+- Workflow přidá e-mail do Ecomailu do seznamu LEADY (id 1) s `trigger_autoresponders: true`, `update_existing: true`, `resubscribe: false`. Novému kontaktu se spustí automatizace WARMUP (id 51263, spouštěč „nový kontakt v seznamu").
+- Ověřeno 12. 12.: odeslání z živého formuláře → běh workflow → kontakt v Ecomailu → záznam spuštění WARMUP. Testovací kontakt: web@coachville.eu.
+- Formulář neposílá oznámení e-mailem (v pluginu je vypnuté „send mail").
+- Na novém webu: stejné chování zajistí serverová funkce formuláře (zadání, kap. 5); do té doby lze volat stejný webhook.
 
 ## Zjištění při úpravách
 
