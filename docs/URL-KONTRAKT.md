@@ -113,3 +113,7 @@ Další kontroly ve fázi 3:
 2. Změnit jen záznam webu (A nebo CNAME pro `coachville.eu` a `www`). **MX, SPF, DKIM a další záznamy pro e-mail se nemění.**
 3. Původní server nechat běžet 30 dní na `stary.coachville.eu` s `noindex` a heslem jako zálohu.
 4. Návrat: vrátit záznam webu na původní IP adresu.
+
+## Dodatek 12. 12. 2026: nová adresa `/zkusenosti/`
+
+Po inventuře přibyla na živém webu stránka **Zkušenosti** (`/zkusenosti/`, id 3304, v menu mezi Blog a Kontakt). Je indexovatelná a v sitemapě. Nový web ji musí obsloužit na stejné adrese se stavem 200. Inventář má tím 399 adres. Obsah stránky není v exportu ze 7. 12., kopie je v `migrace/obsah-novy/zkusenosti-obsah.html`.

@@ -144,3 +144,25 @@ p.larger { font-size: 1.3125rem; }
   .pagination .page-numbers.next, .pagination .page-numbers.prev { flex: 0 0 100%; margin-top: 6px; height: 56px; }
 }
 /* === konec: Strankovani === */
+/* === Menu se 7 polozkami (12. 12. 2026) === */
+#site-header .site-title { flex: 0 0 auto; }
+@media screen and (min-width: 1301px) {
+  #site-header { font-size: 0.9375rem; }
+  nav.site-navigation a { padding: 0.5em 0.65em; }
+  nav.site-navigation li.menu-cta > a { padding: 0.9em 1.25em; margin-left: 0.4em; }
+}
+@media screen and (min-width: 901px) and (max-width: 1300px) {
+  nav.site-navigation a { padding: 0.5em 0.5em; }
+}
+@media screen and (min-width: 901px) and (max-width: 1180px) {
+  #site-header { font-size: 0.75rem; }
+  #site-header .custom-logo { max-width: 170px; height: auto; }
+  nav.site-navigation a { padding: 0.5em 0.4em; }
+  nav.site-navigation li.menu-cta > a { padding: 0.8em 0.9em; }
+}
+@media screen and (min-width: 901px) and (max-width: 1000px) {
+  #site-header .custom-logo { max-width: 140px; }
+  nav.site-navigation a { padding: 0.5em 0.3em; }
+  nav.site-navigation li.menu-cta > a { padding: 0.75em 0.8em; margin-left: 0.2em; }
+}
+/* === konec: Menu se 7 polozkami === */
