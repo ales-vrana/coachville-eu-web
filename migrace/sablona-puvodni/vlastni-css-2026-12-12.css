@@ -129,3 +129,18 @@ p.larger { font-size: 1.3125rem; }
   .kurzy .courses > .course .description p { font-size: 1.0625rem; }
 }
 /* === konec: Nase kurzy citelnost === */
+/* === Strankovani (12. 12. 2026) === */
+.pagination { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px; margin-top: 70px; }
+.pagination::before { content: "Další kouči na dalších stranách"; flex: 0 0 100%; text-align: center; font-size: 1.5rem; font-weight: 700; color: #394A82; margin-bottom: 14px; }
+.pagination .page-numbers { display: inline-flex; align-items: center; justify-content: center; min-width: 54px; height: 54px; padding: 0 16px; border-radius: 9999px; border: 2px solid #394A82; background: #FFF; color: #394A82; font-size: 1.1875rem; font-weight: 700; text-decoration: none; transition: all .2s ease-in; }
+.pagination .page-numbers.current { background: #394A82; color: #FFF; }
+.pagination a.page-numbers:hover, .pagination a.page-numbers:focus { background: #BF933A; border-color: #BF933A; color: #FFF; }
+.pagination .page-numbers.next, .pagination .page-numbers.prev { background: #38C0C3; border-color: #38C0C3; color: #FFF; padding: 0 30px; text-transform: uppercase; letter-spacing: .03em; }
+.pagination .page-numbers.dots { border: 0; background: none; min-width: 0; padding: 0 4px; }
+@media screen and (max-width: 767px) {
+  .pagination { gap: 8px; margin-top: 45px; }
+  .pagination::before { font-size: 1.25rem; }
+  .pagination .page-numbers { min-width: 48px; height: 48px; font-size: 1.0625rem; }
+  .pagination .page-numbers.next, .pagination .page-numbers.prev { flex: 0 0 100%; margin-top: 6px; height: 56px; }
+}
+/* === konec: Strankovani === */
