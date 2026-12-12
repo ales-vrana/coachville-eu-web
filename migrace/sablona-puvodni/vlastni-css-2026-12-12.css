@@ -1,0 +1,87 @@
+/* === Citelnost: vetsi pismo (Claude, 12. 12. 2026). Smazanim tohoto bloku se vse vrati. === */
+#site-header { font-size: 1rem; }
+p.btn > a, a.btn, .wpcf7-submit { font-size: 1rem; }
+.hero .badge { font-size: 1rem; }
+@media screen and (max-width: 767px) {
+  .home .hero .badge { font-size: 0.9375rem; }
+}
+.ceo-profile .position { font-size: 0.9375rem; }
+@media screen and (max-width: 767px) {
+  .ceo-profile .credit { font-size: 0.9375rem; }
+}
+#newsletter__homepage input:not(.wpcf7-submit)::placeholder { font-size: 0.9375rem; }
+@media screen and (max-width: 767px) {
+  #newsletter__homepage input:not(.wpcf7-submit) { font-size: 0.9375rem; }
+}
+.subheading { font-size: 0.9375rem; }
+.coach-grid a { font-size: 1rem; }
+.post-item .post-types { font-size: 0.9375rem; }
+.post-item .post-tags, .post .hero.slim .post-tags { font-size: 1rem; }
+@media screen and (max-width: 767px) {
+  .post-item .post-tags, .post .hero.slim .post-tags { font-size: 0.8125rem; }
+}
+#site-footer { font-size: 0.9375rem; }
+#site-footer h4 { font-size: 1rem; }
+#copyright { font-size: 0.8125rem; }
+.kurzy .courses > .course .tags { font-size: 0.8125rem; }
+@media screen and (max-width: 840px) {
+  .study .columns ol { font-size: 1rem; }
+}
+@media screen and (max-width: 767px) {
+  .kurzy .certificates figure figcaption { font-size: 1rem; }
+  .kurzy .courses > .course { font-size: 1rem; }
+  .kurzy .courses > .course .tags { font-size: 0.8125rem; }
+}
+body:not(.home) .our-coaches .coaches-grid .coach .tags .tag { font-size: 0.9375rem; }
+@media screen and (max-width: 767px) {
+  body:not(.home) .our-coaches .coaches-grid .coach .description { font-size: 1rem; }
+  body:not(.home) .our-coaches .coaches-grid .coach .btn.btn-primary { font-size: 0.9375rem; }
+  body:not(.home) .our-coaches .coaches-grid .coach .tags .tag { font-size: 0.9375rem; }
+}
+.contact-form-wrapper .small { font-size: 0.8125rem; }
+input:not([type="submit"]) { font-size: 0.9375rem; }
+@media screen and (max-width: 767px) {
+  input:not([type="submit"]) { font-size: 0.9375rem; }
+}
+.filters-wrapper ul.filter { font-size: 1rem; }
+@media screen and (max-width: 767px) {
+  .posts-list-page .post-item:not(:first-of-type):not(:nth-of-type(2)) .post-detail-link { font-size: 0.9375rem; }
+}
+.o-mne h3 { font-size: 1rem; }
+.o-mne .taxonomy-post_tag a { font-size: 0.9375rem; }
+.post .hero.slim .post-types { font-size: 0.9375rem; }
+section.hero .post-meta { font-size: 0.8125rem; }
+.coach-reference figure figcaption { font-size: 0.9375rem; }
+.contacts > p { font-size: 1rem; }
+.wp-block-column.course h4 { font-size: 0.9375rem; }
+.wp-block-column.course .em { font-size: 0.9375rem; }
+.wp-block-columns.tags { font-size: 0.8125rem; }
+.price-final em { font-size: 0.8125rem; }
+.price-final .price-save { font-size: 0.8125rem; }
+.generic-page h4, .single-course h4 { font-size: 1rem; }
+.generic-page p.light, .single-course p.light { font-size: 0.9375rem; }
+.generic-page .bluebox, .single-course .bluebox { font-size: 1rem; }
+.generic-page .bluebox p > em, .single-course .bluebox p > em { font-size: 0.9375rem; }
+@media screen and (max-width: 1080px) {
+  .wp-block-column.course { font-size: 1rem; }
+}
+@media screen and (max-width: 767px) {
+  .contacts .btn.btn-primary { font-size: 0.9375rem; }
+}
+.repeatable.narrow .desc span, .repeatable.narrow .desc p { font-size: 0.9375rem; }
+#copyright { opacity: 0.75; }
+/* === konec bloku Citelnost === */
+/* === Tlacitko v menu: Pripravny kurz zdarma (Claude, 12. 12. 2026) === */
+nav.main-navigation li.menu-cta > a { background-color: #38C0C3; color: #FFF; border-radius: 9999px; padding: 0.9em 1.5em; margin-left: 0.6em; text-decoration: none; transition: all .3s ease-in; }
+nav.main-navigation li.menu-cta > a:hover, nav.main-navigation li.menu-cta > a:focus { background-color: #BF933A; color: #FFF; }
+nav.site-navigation a { white-space: nowrap; }
+@media screen and (max-width: 1300px) {
+  #site-header { font-size: 0.8125rem; }
+  nav.site-navigation a { padding: 0.5em 0.55em; }
+  nav.site-navigation li.menu-cta > a { padding: 0.8em 1em; margin-left: 0.3em; }
+}
+nav.mobile-navigation li.menu-cta > a { margin: 0.6em 0 0 1.07em; }
+/* === konec bloku Tlacitko v menu === */
+/* === Kontakt: telefon a e-maily pod sebou (Claude, 12. 12. 2026) === */
+.contacts .column a { display: block; }
+/* === konec bloku Kontakt === */
